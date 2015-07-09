@@ -1,8 +1,8 @@
-**name**: ad.nor
+**name**: norm.p
 
-**title**: Anderson-Darling Normality Test (ad.nor)
+**title**: Anderson-Darling Normality Test (norm.p)
 
-**usage**: ad.nor(my.data)
+**usage**: norm.p(my.data)
 
 **arguments**: item{Numeric}{column position x in the dataframe}
 
